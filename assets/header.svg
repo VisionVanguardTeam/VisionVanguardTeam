@@ -40,10 +40,12 @@
       <circle cx="205" cy="200" r="112" fill="none" stroke="#164e63" stroke-width="1.5" stroke-dasharray="4 10">
         <animateTransform attributeName="transform" type="rotate" from="360 205 200" to="0 205 200" dur="48s" repeatCount="indefinite"/>
       </circle>
-      <polygon points="108,112 170,112 205,196 240,112 302,112 205,298" fill="url(#v)"/>
-      <polygon points="160,112 190,112 205,150 220,112 250,112 205,222" fill="#04101a"/>
-      <circle cx="205" cy="140" r="14" fill="#ffffff">
-        <animate attributeName="r" values="14;10;14" dur="3.2s" repeatCount="indefinite"/>
+      <g fill="none" stroke="#ffffff" stroke-width="26" stroke-linejoin="round">
+        <path d="M105 112 L205 298 L305 112"/>
+        <path d="M148 112 L205 222 L262 112"/>
+      </g>
+      <circle cx="205" cy="140" r="11" fill="#2dd4bf">
+        <animate attributeName="r" values="11;8;11" dur="3.2s" repeatCount="indefinite"/>
         <animate attributeName="opacity" values="1;.55;1" dur="3.2s" repeatCount="indefinite"/>
       </circle>
       <!-- scan line -->
