@@ -18,47 +18,12 @@
 
 ## Explore the frontiers
 
-<details>
-<summary><b>Medical AI</b> — intelligence for clinical images</summary>
-
-Medical image analysis and clinical decision-support systems, built with the discipline clinical work demands: validated pipelines, honest limits, measurable outcomes.
-
-</details>
-
-<details>
-<summary><b>Computer Vision</b> — machines that see the real world</summary>
-
-Detection, segmentation, and tracking engineered for real environments, not benchmark photos.
-
-</details>
-
-<details>
-<summary><b>NLP & AI Agents</b> — Persian language, autonomous systems</summary>
-
-Persian language models, RAG systems, and AI agents that plan, use tools, and finish work.
-
-</details>
-
-<details>
-<summary><b>Data & Optimization</b> — decisions from evidence</summary>
-
-Forecasting, anomaly detection, and optimization that turns raw data into decisions.
-
-</details>
-
-<details>
-<summary><b>Industrial AI</b> — intelligence for machines</summary>
-
-Fault detection and predictive maintenance from sensor data, before failure becomes downtime.
-
-</details>
-
-<details>
-<summary><b>Smart Systems</b> — infrastructure that thinks</summary>
-
-Intelligent grids, transport, and early-warning systems for cities and industries.
-
-</details>
+<img src="assets/project-medical-ai.svg" alt="Medical AI" width="100%" />
+<img src="assets/project-computer-vision.svg" alt="Computer Vision" width="100%" />
+<img src="assets/project-nlp-agents.svg" alt="NLP and AI Agents" width="100%" />
+<img src="assets/project-data-optimization.svg" alt="Data and Optimization" width="100%" />
+<img src="assets/project-industrial-ai.svg" alt="Industrial AI" width="100%" />
+<img src="assets/project-smart-systems.svg" alt="Smart Systems" width="100%" />
 
 ## The engineering core
 
