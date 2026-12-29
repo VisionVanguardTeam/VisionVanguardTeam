@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560" role="img" aria-label="Vision Vanguard capabilities">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7ac74f"/><stop offset="1" stop-color="#00a3e0"/></linearGradient></defs>
+<rect width="1280" height="560" fill="#ffffff"/>
+<rect x="24" y="24" width="394" height="244" rx="16" fill="#ffffff" stroke="#d9edf8" stroke-width="1.5"/>
+<rect x="24" y="24" width="394" height="6" rx="3" fill="url(#g)"/>
+<g transform="translate(52,58) scale(2.1)" fill="none" stroke="url(#g)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M4 12h16"/></g>
+<text x="390" y="82" text-anchor="end" font-family="Consolas,monospace" font-size="16" fill="#65a30d">/01</text>
+<text x="52" y="152" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#0b2a3a">Medical AI</text>
+<text x="52" y="186" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#33617a">Clinical decision support</text>
+<text x="52" y="230" font-family="Consolas,monospace" font-size="15" fill="#0284c7">Segmentation · Classification</text>
+<rect x="442" y="24" width="394" height="244" rx="16" fill="#ffffff" stroke="#d9edf8" stroke-width="1.5"/>
+<rect x="442" y="24" width="394" height="6" rx="3" fill="url(#g)"/>
+<g transform="translate(470,58) scale(2.1)" fill="none" stroke="url(#g)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8a8 8 0 1 0 16 0a8 8 0 1 0-16 0"/></g>
+<text x="808" y="82" text-anchor="end" font-family="Consolas,monospace" font-size="16" fill="#65a30d">/02</text>
+<text x="470" y="152" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#0b2a3a">Computer Vision</text>
+<text x="470" y="186" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#33617a">Perception for the real world</text>
+<text x="470" y="230" font-family="Consolas,monospace" font-size="15" fill="#0284c7">Detection · Tracking · OCR</text>
+<rect x="860" y="24" width="394" height="244" rx="16" fill="#ffffff" stroke="#d9edf8" stroke-width="1.5"/>
+<rect x="860" y="24" width="394" height="6" rx="3" fill="url(#g)"/>
+<g transform="translate(888,58) scale(2.1)" fill="none" stroke="url(#g)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h14v10H9l-4 4z"/></g>
+<text x="1226" y="82" text-anchor="end" font-family="Consolas,monospace" font-size="16" fill="#65a30d">/03</text>
+<text x="888" y="152" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#0b2a3a">NLP and AI Agents</text>
+<text x="888" y="186" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#33617a">Persian language systems</text>
+<text x="888" y="230" font-family="Consolas,monospace" font-size="15" fill="#0284c7">RAG · Agents · Evaluation</text>
+<rect x="24" y="292" width="394" height="244" rx="16" fill="#ffffff" stroke="#d9edf8" stroke-width="1.5"/>
+<rect x="24" y="292" width="394" height="6" rx="3" fill="url(#g)"/>
+<g transform="translate(52,326) scale(2.1)" fill="none" stroke="url(#g)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20L10 12l4 4 6-9"/></g>
+<text x="390" y="350" text-anchor="end" font-family="Consolas,monospace" font-size="16" fill="#65a30d">/04</text>
+<text x="52" y="420" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#0b2a3a">Data and Optimization</text>
+<text x="52" y="454" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#33617a">Decisions, not dashboards</text>
+<text x="52" y="498" font-family="Consolas,monospace" font-size="15" fill="#0284c7">Forecasting · Anomaly</text>
+<rect x="442" y="292" width="394" height="244" rx="16" fill="#ffffff" stroke="#d9edf8" stroke-width="1.5"/>
+<rect x="442" y="292" width="394" height="6" rx="3" fill="url(#g)"/>
+<g transform="translate(470,326) scale(2.1)" fill="none" stroke="url(#g)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4l2-6 4 12 2-6h4"/></g>
+<text x="808" y="350" text-anchor="end" font-family="Consolas,monospace" font-size="16" fill="#65a30d">/05</text>
+<text x="470" y="420" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#0b2a3a">Industrial AI</text>
+<text x="470" y="454" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#33617a">Reliability from sensors</text>
+<text x="470" y="498" font-family="Consolas,monospace" font-size="15" fill="#0284c7">Vibration · Predictive maint.</text>
+<rect x="860" y="292" width="394" height="244" rx="16" fill="#ffffff" stroke="#d9edf8" stroke-width="1.5"/>
+<rect x="860" y="292" width="394" height="6" rx="3" fill="url(#g)"/>
+<g transform="translate(888,326) scale(2.1)" fill="none" stroke="url(#g)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 5v8l-8 5-8-5V8z"/></g>
+<text x="1226" y="350" text-anchor="end" font-family="Consolas,monospace" font-size="16" fill="#65a30d">/06</text>
+<text x="888" y="420" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="27" font-weight="800" fill="#0b2a3a">Smart Systems</text>
+<text x="888" y="454" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="18" fill="#33617a">Infrastructure intelligence</text>
+<text x="888" y="498" font-family="Consolas,monospace" font-size="15" fill="#0284c7">Grids · GIS · Early warning</text>
+</svg>

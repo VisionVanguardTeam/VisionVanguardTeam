@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="210" viewBox="0 0 1280 210" role="img" aria-label="Engineering pipeline from input to proof">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7ac74f"/><stop offset="1" stop-color="#00a3e0"/></linearGradient></defs>
+<rect width="1280" height="210" fill="#ffffff"/>
+<line x1="90" y1="92" x2="1190" y2="92" stroke="url(#g)" stroke-width="3" stroke-dasharray="8 8"><animate attributeName="stroke-dashoffset" values="0;-64" dur="2s" repeatCount="indefinite"/></line>
+<circle cx="90" cy="92" r="34" fill="#ffffff" stroke="url(#g)" stroke-width="3"/>
+<text x="90" y="100" text-anchor="middle" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#0b2a3a">01</text>
+<text x="90" y="158" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="800" letter-spacing="2" fill="#0b2a3a">INPUT</text>
+<text x="90" y="184" text-anchor="middle" font-family="Consolas,monospace" font-size="14" fill="#33617a">data · sensors · text</text>
+<circle r="6" fill="#7ac74f"><animateMotion dur="2.6s" begin="0.0s" repeatCount="indefinite" path="M130 92 L325 92"/></circle>
+<circle cx="365" cy="92" r="34" fill="#ffffff" stroke="url(#g)" stroke-width="3"/>
+<text x="365" y="100" text-anchor="middle" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#0b2a3a">02</text>
+<text x="365" y="158" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="800" letter-spacing="2" fill="#0b2a3a">MODEL</text>
+<text x="365" y="184" text-anchor="middle" font-family="Consolas,monospace" font-size="14" fill="#33617a">trained · calibrated</text>
+<circle r="6" fill="#7ac74f"><animateMotion dur="2.6s" begin="0.55s" repeatCount="indefinite" path="M405 92 L600 92"/></circle>
+<circle cx="640" cy="92" r="34" fill="#ffffff" stroke="url(#g)" stroke-width="3"/>
+<text x="640" y="100" text-anchor="middle" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#0b2a3a">03</text>
+<text x="640" y="158" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="800" letter-spacing="2" fill="#0b2a3a">SYSTEM</text>
+<text x="640" y="184" text-anchor="middle" font-family="Consolas,monospace" font-size="14" fill="#33617a">API · monitoring</text>
+<circle r="6" fill="#7ac74f"><animateMotion dur="2.6s" begin="1.1s" repeatCount="indefinite" path="M680 92 L875 92"/></circle>
+<circle cx="915" cy="92" r="34" fill="#ffffff" stroke="url(#g)" stroke-width="3"/>
+<text x="915" y="100" text-anchor="middle" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#0b2a3a">04</text>
+<text x="915" y="158" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="800" letter-spacing="2" fill="#0b2a3a">DEPLOYMENT</text>
+<text x="915" y="184" text-anchor="middle" font-family="Consolas,monospace" font-size="14" fill="#33617a">edge · cloud · pilot</text>
+<circle r="6" fill="#7ac74f"><animateMotion dur="2.6s" begin="1.6500000000000001s" repeatCount="indefinite" path="M955 92 L1150 92"/></circle>
+<circle cx="1190" cy="92" r="34" fill="#ffffff" stroke="url(#g)" stroke-width="3"/>
+<text x="1190" y="100" text-anchor="middle" font-family="Consolas,monospace" font-size="17" font-weight="700" fill="#0b2a3a">05</text>
+<text x="1190" y="158" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="800" letter-spacing="2" fill="#0b2a3a">PROOF</text>
+<text x="1190" y="184" text-anchor="middle" font-family="Consolas,monospace" font-size="14" fill="#33617a">metrics · error analysis</text>
+</svg>
