@@ -50,11 +50,11 @@ flowchart LR
 
 ## Stack
 
-![Python](https://img.shields.io/badge/Python-04101a?style=for-the-badge&logo=python&logoColor=00a3e0)
-![PyTorch](https://img.shields.io/badge/PyTorch-04101a?style=for-the-badge&logo=pytorch&logoColor=7ac74f)
-![FastAPI](https://img.shields.io/badge/FastAPI-04101a?style=for-the-badge&logo=fastapi&logoColor=00a3e0)
-![Docker](https://img.shields.io/badge/Docker-04101a?style=for-the-badge&logo=docker&logoColor=7ac74f)
-![Linux](https://img.shields.io/badge/Linux-04101a?style=for-the-badge&logo=linux&logoColor=ffffff)
+![Python](https://img.shields.io/badge/Python-ffffff?style=for-the-badge&logo=python&logoColor=00a3e0)
+![PyTorch](https://img.shields.io/badge/PyTorch-ffffff?style=for-the-badge&logo=pytorch&logoColor=7ac74f)
+![FastAPI](https://img.shields.io/badge/FastAPI-ffffff?style=for-the-badge&logo=fastapi&logoColor=00a3e0)
+![Docker](https://img.shields.io/badge/Docker-ffffff?style=for-the-badge&logo=docker&logoColor=7ac74f)
+![Linux](https://img.shields.io/badge/Linux-ffffff?style=for-the-badge&logo=linux&logoColor=ffffff)
 
 <div align="center">
 
