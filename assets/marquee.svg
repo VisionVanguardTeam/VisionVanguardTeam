@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="64" viewBox="0 0 1280 64" role="img" aria-label="Engineering disciplines">
-<rect width="1280" height="64" rx="14" fill="#04101a"/><rect width="1280" height="64" rx="14" fill="none" stroke="#075985"/>
-<g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="2" fill="#7dd3fc">
+<rect width="1280" height="64" rx="14" fill="#0b2a3a"/><rect width="1280" height="64" rx="14" fill="none" stroke="#075985"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="2" fill="#0284c7">
 <text x="0" y="42">SOFTWARE ENGINEERING ✦ AI / ML ✦ COMPUTER VISION ✦ MEDICAL AI ✦ AI AGENTS ✦ DATA ENGINEERING ✦ MLOPS ✦ INDUSTRIAL AI ✦ SMART SYSTEMS ✦ PRODUCT PLATFORMS ✦ <animate attributeName="x" values="0;-1500" dur="22s" repeatCount="indefinite"/></text>
 <text x="1500" y="42">SOFTWARE ENGINEERING ✦ AI / ML ✦ COMPUTER VISION ✦ MEDICAL AI ✦ AI AGENTS ✦ DATA ENGINEERING ✦ MLOPS ✦ INDUSTRIAL AI ✦ SMART SYSTEMS ✦ PRODUCT PLATFORMS ✦ <animate attributeName="x" values="1500;0" dur="22s" repeatCount="indefinite"/></text></g></svg>

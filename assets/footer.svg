@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="180" viewBox="0 0 1280 180" role="img" aria-label="Vision Vanguard">
 <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0284c7"/><stop offset=".5" stop-color="#7ac74f"/><stop offset="1" stop-color="#65a30d"/></linearGradient></defs>
-<rect width="1280" height="180" fill="#03090f"/>
+<rect width="1280" height="180" fill="#0b2a3a"/>
 <path d="M0 110 Q 160 60 320 110 T 640 110 T 960 110 T 1280 110 L1280 180 L0 180 Z" fill="url(#g)" opacity=".35">
 <animate attributeName="d" values="M0 110 Q 160 60 320 110 T 640 110 T 960 110 T 1280 110 L1280 180 L0 180 Z;M0 110 Q 160 160 320 110 T 640 110 T 960 110 T 1280 110 L1280 180 L0 180 Z;M0 110 Q 160 60 320 110 T 640 110 T 960 110 T 1280 110 L1280 180 L0 180 Z" dur="6s" repeatCount="indefinite"/></path>
-<text x="640" y="66" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="4" fill="#ffffff">VISION VANGUARD</text>
-<text x="640" y="102" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#bae6fd">We do not chase noise. We build proof.</text></svg>
+<text x="640" y="66" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="34" font-weight="800" letter-spacing="4" fill="#0b2a3a">VISION VANGUARD</text>
+<text x="640" y="102" text-anchor="middle" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="20" fill="#33617a">We do not chase noise. We build proof.</text></svg>
