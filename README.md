@@ -85,10 +85,10 @@ flowchart LR
 
 ## Stack
 
-![Python](https://img.shields.io/badge/Python-04101a?style=for-the-badge&logo=python&logoColor=22d3ee)
-![PyTorch](https://img.shields.io/badge/PyTorch-04101a?style=for-the-badge&logo=pytorch&logoColor=2dd4bf)
-![FastAPI](https://img.shields.io/badge/FastAPI-04101a?style=for-the-badge&logo=fastapi&logoColor=22d3ee)
-![Docker](https://img.shields.io/badge/Docker-04101a?style=for-the-badge&logo=docker&logoColor=2dd4bf)
+![Python](https://img.shields.io/badge/Python-04101a?style=for-the-badge&logo=python&logoColor=00a3e0)
+![PyTorch](https://img.shields.io/badge/PyTorch-04101a?style=for-the-badge&logo=pytorch&logoColor=7ac74f)
+![FastAPI](https://img.shields.io/badge/FastAPI-04101a?style=for-the-badge&logo=fastapi&logoColor=00a3e0)
+![Docker](https://img.shields.io/badge/Docker-04101a?style=for-the-badge&logo=docker&logoColor=7ac74f)
 ![Linux](https://img.shields.io/badge/Linux-04101a?style=for-the-badge&logo=linux&logoColor=ffffff)
 
 <div align="center">
