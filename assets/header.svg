@@ -21,7 +21,7 @@
     <rect width="1280" height="420" fill="url(#glow)"/>
     <rect width="1280" height="420" fill="url(#dots)"/>
     <!-- neural constellation -->
-    <g stroke="#00a3e0" stroke-opacity="0.25" stroke-width="1">
+    <g fill="none" stroke="#00a3e0" stroke-opacity="0.25" stroke-width="1">
       <path d="M980 70 L1080 130 L1180 80 L1240 170 L1130 230 L1030 190 L980 70 M1080 130 L1130 230 M1080 130 L1180 80"/>
     </g>
     <g fill="#0284c7">
