@@ -1,4 +1,4 @@
-<img src="assets/banner-corporate.svg" alt="Vision Vanguard — Visual Intelligence Research Team" width="100%" />
+<img src="assets/hero.svg" alt="Vision Vanguard — Visual Intelligence Research Team" width="100%" />
 
 ## Applied AI, engineered end to end
 
@@ -8,14 +8,7 @@ We do not chase noise. **We build proof.**
 
 ## Capabilities
 
-| Domain | What we build | Core methods |
-|---|---|---|
-| **Medical AI** | Medical image analysis and clinical decision support | Segmentation, classification, calibrated validation |
-| **Computer Vision** | Perception systems for cameras, video and edge devices | Detection, tracking, OCR, pose estimation |
-| **NLP & AI Agents** | Persian language systems and autonomous agents | Entity extraction, RAG, agent orchestration, evaluation |
-| **Data & Optimization** | Decision systems over operational and financial data | Forecasting, anomaly detection, allocation optimization |
-| **Industrial AI** | Reliability and fault detection for industrial equipment | Vibration analysis, predictive maintenance |
-| **Smart Systems** | Intelligent monitoring for grids, land and cities | Remote sensing, GIS, early warning, telemetry |
+<img src="assets/capabilities.svg" alt="Vision Vanguard capabilities — six domains" width="100%" />
 
 ## Selected work
 
@@ -35,6 +28,8 @@ We do not chase noise. **We build proof.**
 | Production-line product defect detection | Computer Vision |
 
 ## How we work
+
+<img src="assets/pipeline.svg" alt="Engineering pipeline — input, model, system, deployment, proof" width="100%" />
 
 1. **Problem first.** We define the decision the system must improve, and the metric that proves it.
 2. **Data discipline.** Versioned datasets, leakage checks, and honest held-out validation.
