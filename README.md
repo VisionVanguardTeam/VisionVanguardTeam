@@ -18,12 +18,81 @@
 
 ## Explore the frontiers
 
-<img src="assets/project-medical-ai.svg" alt="Medical AI" width="100%" />
-<img src="assets/project-computer-vision.svg" alt="Computer Vision" width="100%" />
-<img src="assets/project-nlp-agents.svg" alt="NLP and AI Agents" width="100%" />
-<img src="assets/project-data-optimization.svg" alt="Data and Optimization" width="100%" />
-<img src="assets/project-industrial-ai.svg" alt="Industrial AI" width="100%" />
-<img src="assets/project-smart-systems.svg" alt="Smart Systems" width="100%" />
+<img src="assets/atlas.svg" alt="Vision Vanguard Frontier Atlas — six engineering domains around one core" width="100%" />
+
+One core, six engineering frontiers. Every frontier runs the same discipline: **input → model → system → deployment → proof**. Open a frontier to see how it is engineered.
+
+<details>
+<summary><b>01 · Medical AI</b> — images in, clinical evidence out</summary>
+
+| Layer | Engineering |
+|---|---|
+| Input | DICOM, MRI, CT, ultrasound — de-identified, versioned datasets |
+| Model | Segmentation and classification networks, calibrated thresholds |
+| System | Inference service with audit trail and human-in-the-loop review |
+| Proof | Held-out validation, error analysis, clinician feedback loop |
+
+</details>
+
+<details>
+<summary><b>02 · Computer Vision</b> — perception that survives the real world</summary>
+
+| Layer | Engineering |
+|---|---|
+| Input | Cameras, video streams, edge devices — lighting and motion variance |
+| Model | Detection, segmentation, tracking, OCR under latency budgets |
+| System | Streaming pipeline, frame sampling, alert routing |
+| Proof | Field tests, false-alarm rates, drift monitoring |
+
+</details>
+
+<details>
+<summary><b>03 · NLP & AI Agents</b> — Persian language, reasoning systems</summary>
+
+| Layer | Engineering |
+|---|---|
+| Input | Persian text, documents, APIs, tool ecosystems |
+| Model | LLM agents with retrieval, memory, and guardrails |
+| System | Orchestration, evaluation harness, cost/latency control |
+| Proof | Task benchmarks, failure taxonomies, regression suites |
+
+</details>
+
+<details>
+<summary><b>04 · Data & Optimization</b> — decisions, not dashboards</summary>
+
+| Layer | Engineering |
+|---|---|
+| Input | Operational records, signals, time series |
+| Model | Forecasting, anomaly detection, deduplication, optimization |
+| System | Pipelines with data contracts and quality gates |
+| Proof | Backtesting, shadow deployment, measured decision impact |
+
+</details>
+
+<details>
+<summary><b>05 · Industrial AI</b> — reliability from sensor data</summary>
+
+| Layer | Engineering |
+|---|---|
+| Input | Vibration, temperature, current, process telemetry |
+| Model | Fault detection, remaining-life estimation, root-cause ranking |
+| System | Edge preprocessing, alert thresholds tuned per asset |
+| Proof | Downtime avoided, precision/recall on real fault events |
+
+</details>
+
+<details>
+<summary><b>06 · Smart Systems</b> — infrastructure that watches itself</summary>
+
+| Layer | Engineering |
+|---|---|
+| Input | Grid telemetry, transport flows, environmental sensors |
+| Model | Load forecasting, multi-hazard early warning, anomaly maps |
+| System | GIS layers, real-time dashboards, escalation workflows |
+| Proof | Pilot validation with operators, latency and coverage metrics |
+
+</details>
 
 ## The engineering core
 
